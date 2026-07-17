@@ -1,0 +1,9 @@
+package com.example.smart_ledger.service;
+
+import com.example.smart_ledger.entity.User;
+
+public interface UserService {
+    void addUser(User user);
+    User searchUser(String username);
+    User login(String username,String password);
+}
