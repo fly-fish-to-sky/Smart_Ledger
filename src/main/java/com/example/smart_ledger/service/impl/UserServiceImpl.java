@@ -46,4 +46,33 @@ public class UserServiceImpl implements UserService {
         }
         return user;
     }
+
+    @Override
+    public void deleteUser(User user){
+        String username=user.getUsername();
+        User deleteuser=userMapper.selectByUsername(username);
+        if(deleteuser==null){
+            throw new RuntimeException("没有该账户");
+        }
+        String password=user.getPassword();
+        if(!password.equals(deleteuser.getPassword())){
+            throw new RuntimeException("密码错误");
+        }
+        userMapper.deleteByUsername(username);
+    }
+
+    @Override
+    public void updatePassword(String username,String oldPwd,String newPwd){
+        User user=userMapper.selectByUsername(username);
+        if(user==null){
+            throw new RuntimeException("未查询到该账户");
+        }
+        if(!oldPwd.equals(user.getPassword())){
+            throw new RuntimeException("密码错误");
+        }
+        if(newPwd.length()<6){
+            throw new RuntimeException("密码不能小于6位");
+        }
+        userMapper.updatePwd(username,newPwd);
+    }
 }
