@@ -1,9 +1,8 @@
 package com.example.smart_ledger.controller;
 
 import com.example.smart_ledger.entity.User;
-import com.example.smart_ledger.service.UserService;
+import com.example.smart_ledger.service.api.UserService;
 import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 @RestController

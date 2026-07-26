@@ -1,4 +1,4 @@
-package com.example.smart_ledger.service;
+package com.example.smart_ledger.service.api;
 
 import com.example.smart_ledger.entity.User;
 

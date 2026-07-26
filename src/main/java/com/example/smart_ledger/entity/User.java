@@ -1,5 +1,6 @@
 package com.example.smart_ledger.entity;
 
+import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 public class User {
@@ -7,6 +8,8 @@ public class User {
     private String username;
     private String password;
     private LocalDateTime createTime;
+    private BigDecimal total_income;
+    private BigDecimal total_expend;
 
     public User() {
     }
@@ -41,5 +44,21 @@ public class User {
 
     public void setCreateTime(LocalDateTime createTime) {
         this.createTime = createTime;
+    }
+
+    public BigDecimal getTotal_expend() {
+        return total_expend;
+    }
+
+    public BigDecimal getTotal_income() {
+        return total_income;
+    }
+
+    public void setTotal_expend(BigDecimal total_expend) {
+        this.total_expend = total_expend;
+    }
+
+    public void setTotal_income(BigDecimal total_income) {
+        this.total_income = total_income;
     }
 }

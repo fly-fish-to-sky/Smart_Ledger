@@ -2,7 +2,7 @@ package com.example.smart_ledger.service.impl;
 
 import com.example.smart_ledger.entity.User;
 import com.example.smart_ledger.mapper.UserMapper;
-import com.example.smart_ledger.service.UserService;
+import com.example.smart_ledger.service.api.UserService;
 import org.springframework.stereotype.Service;
 
 @Service
