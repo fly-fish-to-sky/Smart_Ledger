@@ -32,7 +32,11 @@ public class UserServiceImpl implements UserService {
 
     @Override
     public User searchUser(String username) {
-        return userMapper.selectByUsername(username);
+        User user=userMapper.selectByUsername(username);
+        if(user==null){
+            throw new RuntimeException("未查询到该用户");
+        }
+        return user;
     }
 
     @Override

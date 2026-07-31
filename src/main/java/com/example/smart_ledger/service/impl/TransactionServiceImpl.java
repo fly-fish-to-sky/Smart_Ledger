@@ -4,6 +4,7 @@ import com.example.smart_ledger.dto.Transaction.UpdateTransactionRequest;
 import com.example.smart_ledger.service.api.TransactionService;
 import com.example.smart_ledger.entity.Transaction;
 import com.example.smart_ledger.mapper.TransactionMapper;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import com.example.smart_ledger.dto.Transaction.AddTransactionRequest;
 import com.example.smart_ledger.mapper.UserMapper;
@@ -19,8 +20,8 @@ public class TransactionServiceImpl implements TransactionService {
     private final UserMapper UserMapper;
 
     public TransactionServiceImpl(TransactionMapper TransactionMapper,UserMapper UserMapper){
-        this.TransactionMapper=TransactionMapper;
         this.UserMapper=UserMapper;
+        this.TransactionMapper=TransactionMapper;
     }
 
     @Override
